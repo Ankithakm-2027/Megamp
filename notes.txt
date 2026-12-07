@@ -1,0 +1,31 @@
+Megamp Battery Warranty Claims Dashboard - Notes
+================================================
+
+1. What I Would Add With More Time
+----------------------------------
+- Backend Integration:
+  Connect index.html to the REST API and PostgreSQL database described in
+  proposal.pdf (replacing the in-page sample array with fetch() calls so all
+  updates persist across users and page reloads).
+
+- Add New Claim & Inspection Notes:
+  Add a simple "New Claim" form to register incoming battery failures and a
+  short note box when a claim is moved to Inspection, Approved, or Rejected
+  so technicians and managers can record the reason.
+
+- Role-Based Login View:
+  Add a staff login screen and hide/disable Approve and Reject buttons for
+  non-manager roles, enforced on the backend API.
+
+- Extra Usability Features:
+  * Save changes in browser localStorage as a quick offline demo persistence.
+  * Sort table columns (for example, newest or oldest claim date first).
+  * Export the filtered claims table to a CSV file for weekly reporting.
+  * Show a claim's status change history when clicking a claim number.
+
+2. AI Tools Used
+----------------
+- Antigravity (Google Deepmind AI coding assistant):
+  Used to structure the single-file HTML/CSS/JavaScript dashboard cleanly,
+  ensure accessibility and responsive mobile layout, draft and format the
+  one-page backend proposal (proposal.pdf), and review the code for clarity.
